@@ -13,7 +13,7 @@ setTimeout(updateSmsPreview, 800);
 });
 })();
 ;
-var SUPA_URL = 'https://qwaecxuisaccuaoncwjj.supabase.co';
+var SUPA_URL = 'https://api.fereshteganphoto.ir';
 var SUPA_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF3YWVjeHVpc2FjY3Vhb25jd2pqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA2NDU0OTcsImV4cCI6MjA5NjIyMTQ5N30.nz6Tka_L05Eelrvu6HYgkO46A3cARQqtwj1gqZVrUPw';
 
 /* ===== Supabase Auth (جایگزین امن سیستم قدیمی رمز متن‌ساده در جدول settings) =====
